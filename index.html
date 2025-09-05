@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Blog Home Page</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="logo">ColorCraft</a>
+            <div>
+             <a class="nav-links" href="Home">Home</a>
+              <a class="nav-links" href="About Us">About Us</a>
+               <a class="nav-links" href="Contact">Contact</a></div>
+          
+                </nav>
+            </header>
+<!--Sidebar -->
+    <aside class="sidebar">
+         <button id="toggleSidebar" class="toggle-btn">
+      <i class="fa-solid fa-bars"> </i>
+    </button>   
+    <a class="aside-links" href="Home">
+      <i class="fa-solid fa-house"></i> <span>Home</span></a>
+    <a class="aside-links" href="About Us">
+      <i class="fa-solid fa-circle-info"></i><span>About Us</span></a>
+    <a class="aside-links" href="Contact">
+      <i class="fa-solid fa-envelope"></i> <span>Contact</span></a>
+  </aside>  
+  <!--Hero Section Starts From Here -->    
+            <section class="hero">
+                <img src="image/Screenshot 2025-09-03 231813.png" alt="hero image">
+                 <form action="/search" method="get" class="searchbar">
+                  <input type="search" placeholder="Search...."required>
+                  <button type="submit">
+                    <i class="fa fa-search"></i>
+                  </button>
+                </form>
+                <div class="hero-content">
+                <h1>Discover the Great Outdoors</h1>
+                <p>Explore scenic trails, hidden campsites & more</p> 
+               <button class="hero-btn" id="themeToggle">Read More</button>
+
+            </div>
+            </section>
+             <h2>Into the Wild – Nature Stories & Tips</h2>
+<!--Blog Post Cards-->
+<section class="blog-grid">
+ 
+  <article class="blog-card">
+    <img src="image/post1.png" alt="post thumbnail">
+    <h3>8 of the World's Most Spectacular Scuba Destinations</h3>
+    <p>Scuba diving is an exciting way to see parts of the planet where few travelers ever venture. Tank-aided diving opens the door to an underwater world where nature still dominates. </p>
+     <div class="meta">
+      <time datetime="2021-05-10">Updated May 10, 2021</time>
+      <span class="category">Travel</span>
+    </div>
+    <a href="#" class="read-more">Read More</a>
+  </article>
+<!--Post2-->
+    <article class="blog-card">
+    <img src="image/post 2.png" alt="post thumbnail">
+    <h3>The 7 Best National Parks in Namibia for Nature Lovers to Visit</h3>
+    <p>It is the type of place where sand dunes are way taller than the buildings and where going on a road trip means you probably wont see another soul the entire day.People Come to Namibia for its vast space, wildlife and dramatic sceneary</p>
+     <div class="meta">
+      <time datetime="2024-09-10">Sep 10, 2024</time>
+      <span class="category">Travel</span>
+    </div>
+    <a href="#" class="read-more">Read More</a>
+  </article>
+<!--post 3-->
+    <article class="blog-card">
+    <img src="image/post3.png" alt="post thumbnail">
+    <h3>The 5 Best Things To Do In Indonesia for Nature Lovers</h3>
+    <p>up of over 14,000 islands, Indonesia is the world’s largest archipelago, extending from the tip of Southeast Asia to just off the coast of Australia</p>
+     <div class="meta">
+      <time datetime="2022-12-16">December 16, 2022</time>
+      <span class="category">Travel</span>
+    </div>
+    <a href="#" class="read-more">Read More</a>
+  </article>
+  <!--Post 4-->
+      <article class="blog-card">
+    <img src="image/post4.png" alt="post thumbnail">
+    <h3>7 Simple Ways to Support Local Communities When You Travel</h3>
+    <p>When we travel to new places, supporting the local community should always be a consideration when  planning our trip </p>
+     <div class="meta">
+      <time datetime="2024-10-23">Oct 23, 2024</time>
+      <span class="category">Community Support</span>
+    </div>
+    <a href="#" class="read-more">Read More</a>
+  </article>
+<!--post 5-->
+      <article class="blog-card">
+    <img src="image/post5.png" alt="post thumbnail">
+    <h3>7 Travel Tech Essentials for International Travelers</h3>
+    <p>comfort and convenience of international travel has come a long way in recent years, thanks in part to the invention of more and more tech essentials for travelers.</p>
+     <div class="meta">
+      <time datetime="2021-05-10"> May 10, 2021</time>
+      <span class="category">Travel Essentials</span>
+    </div>
+    <a href="#" class="read-more">Read More</a>
+  </article>
+<!--Post 6-->
+      <article class="blog-card">
+    <img src="image/post6.png" alt="post thumbnail">
+    <h3>The Ultimate Guide on Travel to Jordan</h3>
+    <p> The region is best known for its ancient history, rich cultures, and sprawling desert. But there are countless other reasons to travel to Jordan.</p>
+     <div class="meta">
+      <time datetime="2020-03-03">March 3, 2020</time>
+      <span class="category">Ecotourasim</span>
+    </div>
+    <a href="#" class="read-more">Read More</a>
+  </article>
+</section>
+<!--Footer Code-->
+            <footer class="footer">
+              <div class="footer-container">
+              <h1>ColorCraft</h1>
+              <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="Home">Home</a>
+                <a href="About Us">About Us</a>
+                <a href="Contact">Contact</a>
+              </div>
+              <div class="footer-social">
+                <h3>Follow Us</h3>
+                 <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/hareem-shakeel-567515354"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+
+              </div>
+              
+</div>
+  <div class="footer-bottom">
+    <p>© 2025 Hareem Shakeel All rights reserved.</p>
+  </div>
+            </footer>
+ <script>
+  const toggleBtn = document.getElementById('toggleSidebar');
+  const sidebar = document.querySelector('.sidebar');
+
+  // Sidebar open/close
+  toggleBtn.addEventListener('click', () => {
+    sidebar.classList.toggle('collapsed');
+  });
+
+  // Dark/light theme toggle
+  const themeToggleBtn = document.getElementById('themeToggle');
+  themeToggleBtn.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+  });
+  const searchInput = document.getElementById('search');
+const blogCards = document.querySelectorAll('.blog-card');
+
+searchInput.addEventListener('input', () => {
+  const query = searchInput.value.toLowerCase().trim();
+
+  blogCards.forEach(card => {
+    const category = card.dataset.category.toLowerCase();
+    // agar category me query shamil hai to dikhado
+    if (category.includes(query)) {
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+});
+</script>
+
+       
+</body>
+</html>
